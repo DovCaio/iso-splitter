@@ -30,7 +30,7 @@ func parsePrimaryVolumeDescriptor(data []byte) (*Image, error) {
 	}
 
 	image := &Image{
-		VolumeId:        volumeId,
+		VolumeID:        volumeId,
 		Size:            int64(volumeSpace) * int64(logicalBlockSize),
 		LogicalBlockSize: int64(logicalBlockSize),
 		RootDirectory:   rootEntry,

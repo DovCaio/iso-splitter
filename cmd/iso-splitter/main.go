@@ -14,11 +14,9 @@ var (
 )
 
 func main() {
-	cmd := cli.NewRootCommand()
+	cmd := cli.GetRootCommand()
 
-	if err := cmd.Execute(); err != nil {
-		panic(err)
-	}
+
 	
 	cmd.Flags().StringVarP(&inputFile, "input", "i", "", "Path to the input ISO file")
 	cmd.Flags().StringVarP(&outputDir, "output", "o", "", "Directory to save the split chunks")

@@ -61,8 +61,8 @@ func TestParsePrimaryVolumeDescriptor(t *testing.T) {
 		t.Fatal("expected image, got nil")
 	}
 
-	if image.VolumeId != "TEST_DISC" {
-		t.Errorf("expected VolumeId TEST_DISC, got %q", image.VolumeId)
+	if image.VolumeID != "TEST_DISC" {
+		t.Errorf("expected VolumeID TEST_DISC, got %q", image.VolumeID)
 	}
 
 	if image.Size != 2048000 {
